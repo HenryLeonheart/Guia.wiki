@@ -2,7 +2,6 @@ A Maioria das aplicações CFW e software foram feitos para usar uma versão da 
 
 Se está numa versão entre 9.0.0 e 10.7.0, pode simplesmente seguir [estas](https://github.com/HenryLeonheart/Guia/wiki) instruções.     
 
-
 Se já tem a sua 3DS hackeada e tem uma configuração com RedNAND, este guia lida exclusivamente com a SysNAND e deve seguir todas as instruções aplicando-as à SysNAND. Tome nota que os termos EmuNAND e RedNAND referem-se a métodos ligeiramente diferentes do [mesmo conceito](http://3dbrew.org/wiki/NAND_Redirection).
 
 **Isto APENAS funciona nas regiões  EUR / JPN / USA!**
