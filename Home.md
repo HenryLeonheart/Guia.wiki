@@ -1,4 +1,4 @@
-##Se está no meio do guia antigo, pode acedê-lo clicando [aqui](https://github.com/HenryLeonheart/Guide_Portuguese_RedNAND).
+##Se está a meio do guia antigo, pode acedê-lo clicando [aqui](https://github.com/HenryLeonheart/Guide_Portuguese_RedNAND).
 
 ####Este guia precisa da _sua_ ajuda para semear [estes](https://github.com/Plailect/Guide/archive/gh-pages.zip) torrents!
 
