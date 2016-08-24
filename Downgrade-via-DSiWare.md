@@ -45,10 +45,9 @@ As Transferências de dados podem ser feitas apenas uma vez por semana.
 3. **Faça backup de todos os ficheiros em ambos os cartões da 3DS para duas pastas separadas no seu computador, todos os ficheiros vão ser apagados!**
 4. Na **3DS #1**, pressione Start quando ligar a consola para iniciar o Hourglass9
 5. Se não tem um backup `NANDmin.bin` no seu computador feito na Parte 2, faça o seguinte:
-  + Vá a "SysNAND Options" e faça backup da SysNAND para 'sysNAND.bin'
+  + Vá a "SysNAND Options", depois "SysNAND Backup/Restore" e faça um backup **(min size)** da SysNAND para 'NANDmin.bin'
   + Pressione Select no menu principal para ejetar o seu cartão SD, depois coloque-o no seu computador
-  + Renomeie 'sysNAND.bin' para 'sysNAND-A9LHAX.bin', 'sysNAND.bin.sha' e 'sysNAND-A9LHAX.bin.sha'
-  + Copie ambos para um local seguro no seu computador; este é o backup da SysNAND que contem o arm9loaderhax **(O seu backup deve ter um dos seguintes tamanhos [nesta](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Tamanho-da-NAND) página; Se não tiver, deve apagar e fazer um nova!)**
+  + Copie 'NANDmin.bin' e ''NANDmin.bin'.sha' da pasta `files9` do seu cartão SD para um local seguro no seu computador; faça múltiplos backups em vários locais; este backup vai salvá-lo de um bloqueio se algo correr mal no futuro**(O seu backup deve ter um dos seguintes tamanhos [nesta](https://github.com/HenryLeonheart/Guia/wiki/Tamanho-da-NAND) página; Se não tiver, deve apagar e fazer um nova!)**
 6. Pressione Select no menu principal para ejetar o cartão SD da **3DS #1** e coloque-o no seu computador
 7. Ponha o cartão SD da **3DS #2** no seu computador
 8. **Faça backup de todos os ficheiros em ambos os cartões SD em duas pastas separadas no seu computador (crie as pastas de modo a que as consiga distinguir)!**
@@ -64,7 +63,7 @@ As Transferências de dados podem ser feitas apenas uma vez por semana.
 3. Pressione Select para ejetar o cartão SD e colocá-lo no computador
 4. Extraia o Universal Inject Generator e copie o ficheiro 'hs.app' do cartão SD e o 'FBI.cia' do zip do FBI para a pasta input
 5. Faça duplo clique no ficheiro `go.bat` *(ou execute o ficheiro `go.sh` com o Terminal no Linux, ou faça duplo cliqueno ficheiro `Mac_inject_launcher.app` no Mac)*
-6. Copie o ficheiro 'FBI_inject_with_banner.app' para a raíz do cartão SD e reinsira o cartão na 3DS
+6. Copie o ficheiro 'FBI_inject_with_banner.app' para a pasta `/files9/` na raíz do cartão SD e reinsira o cartão na 3DS
 7. Pressione B no Hourglass9, vá a SysNAND Backup/Restore" e selecione "Health & Safety Inject"
 8. Pressione para baixo e selecione 'FBI_inject_with_banner.app', depois pressione A para injetar
 9. Volte ao menu principal e pressione Start para reiniciar
@@ -93,26 +92,18 @@ As Transferências de dados podem ser feitas apenas uma vez por semana.
 
 ##### Secção IV - Transferência de dados
 
-1. Pressione Start para iniciar o Hourglass9
-2. Se não tem um `sysNAND-A9LHAX.bin` no seu computador feito durante a Parte 5, faça o seguinte:
-  + Vá a "SysNAND Backup/Restore" e faça backup da SysNAND para `sysNAND.bin`
-  + Pressione Select no menu principal para ejetar o seu cartão SD, depois coloque-o no seu computador
-  + Renomeie `sysNAND.bin` para `sysNAND-A9LHAX.bin`, `sysNAND.bin.sha` e `sysNAND-A9LHAX.bin.sha`, 
-  + Copie ambos para um local seguro no seu computador; este é o backup da SysNAND que contem o arm9loaderhax **(O seu backup deve ter um dos seguintes tamanhos [nesta](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Tamanho-da-NAND) página; Se não tiver, deve apagar e fazer um nova!)**
-3. Pressione Select no menu principal para ejetar o cartão SD da **3DS #1** e coloque-o no seu computador
-4. Ponha o cartão SD da **3DS #2** no seu computador
-5. **Faça backup de todos os ficheiros em ambos os cartões SD em duas pastas separadas no seu computador (crie as pastas de modo a que as consiga distinguir)!**
-6. Reinsira cada cartão SD de volta nas consolas correspondentes
-7. Pressione Start para reiniciar
-8. Se a **3DS #2** tiver um Nintendo Network ID associado, deve formatar a consola usando as Definições da Consola:
+1. **Faça backup de todos os ficheiros em ambos os cartões SD em duas pastas separadas no seu computador (crie as pastas de modo a que as consiga distinguir)!**
+2. Reinsira cada cartão SD de volta nas consolas correspondentes
+3. Pressione Start para reiniciar
+4. Se a **3DS #2** tiver um Nintendo Network ID associado, deve formatar a consola usando as Definições da Consola:
   + Vá à quinta página da opção "Outras Definições" e selecione "Formatar Memória", depois siga todas as instruções
-9. 
+5. 
   + A sua 3DS com CFW = 3DS #1 = "Sistema Original"
   + A sua 3DS Stock = 3DS #2 = "Sistema Alvo"
   + **Mova os títulos DSiWare quando pedido!**
   + **Não** apague os conteúdos do cartão SD da consola alvo quando lhe for perguntado
   + Tenha a certeza que nenhuma das baterias das consolas irá terminar durante a transferência
-10. Vá a [este link](http://www.nintendo.pt/Assistencia/Nintendo-3DS-e-Nintendo-2DS/Transfer-ecirc-ncia-de-dados-entre-consolas-Nintendo-3DS-e-Nintendo-3DS-XL/Como-efetuar-uma-transferencia-de-dados-com-as-consolas-Nintendo-3DS-e-Nintendo-3DS-XL/Como-efetuar-uma-transferencia-de-dados-com-as-consolas-Nintendo-3DS-e-Nintendo-3DS-XL-592194.html) ou [este vídeo](http://www.nintendo.pt/Assistencia/Nintendo-3DS-e-Nintendo-2DS/Transfer-ecirc-ncia-de-dados-entre-consolas-Nintendo-3DS-e-Nintendo-3DS-XL/Video-demonstrativo-Transferencia-de-dados-entre-as-consolas-Nintendo-3DS-e-Nintendo-3DS-XL/Video-demonstrativo-Transferencia-de-dados-entre-as-consolas-Nintendo-3DS-e-Nintendo-3DS-XL-592201.html) e siga as instruções oficiais da Nintendo para transferir um sistema para outro tendo em conta o que leu acima.
+6. Vá a [este link](http://www.nintendo.pt/Assistencia/Nintendo-3DS-e-Nintendo-2DS/Transfer-ecirc-ncia-de-dados-entre-consolas-Nintendo-3DS-e-Nintendo-3DS-XL/Como-efetuar-uma-transferencia-de-dados-com-as-consolas-Nintendo-3DS-e-Nintendo-3DS-XL/Como-efetuar-uma-transferencia-de-dados-com-as-consolas-Nintendo-3DS-e-Nintendo-3DS-XL-592194.html) ou [este vídeo](http://www.nintendo.pt/Assistencia/Nintendo-3DS-e-Nintendo-2DS/Transfer-ecirc-ncia-de-dados-entre-consolas-Nintendo-3DS-e-Nintendo-3DS-XL/Video-demonstrativo-Transferencia-de-dados-entre-as-consolas-Nintendo-3DS-e-Nintendo-3DS-XL/Video-demonstrativo-Transferencia-de-dados-entre-as-consolas-Nintendo-3DS-e-Nintendo-3DS-XL-592201.html) e siga as instruções oficiais da Nintendo para transferir um sistema para outro tendo em conta o que leu acima.
 
 
 ##### Secção V - Restaurar a 3DS #1   
@@ -153,4 +144,7 @@ As Transferências de dados podem ser feitas apenas uma vez por semana.
 5. Reinicie
 
 A versão de software da **3DS #2** *NÃO* terá mudado nas Definições da Consola mas o exploit funcionou
+
+Pode continuar a partir da página [Homebrew Launcher (Sem Browser)](Homebrew-Launcher-(Sem-Browser)) ou [Homebrew Launcher (Browser)](Homebrew-Launcher-(Browser)), dependendo da sua versão na tabela da página [Parte 1 - Decrypt9](Parte-1-(Decrypt9)).
+
 
