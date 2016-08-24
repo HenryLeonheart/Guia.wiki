@@ -1,38 +1,38 @@
-This is add-on section for moving the contents of a previous RedNAND to your new SysNAND CFW, then removing the old EmuNAND partition.
+Esta é uma secção extra para mover os conteúdos de uma RedNAND para a sua nova SysNAND com CFW e depois remover a antiga partição da EmuNAND.
 
-**You MUST have already completed Part 3 and installed arm9loaderhax + Luma3DS to use this.**
+**TEM de já ter completado a Parte 3 e instalado o arm9loaderhax + Luma3DS para usar isto.**
 
-Note that the terms EmuNAND and RedNAND refer to slightly different implementations of [the same concept](http://3dbrew.org/wiki/NAND_Redirection).
+Tenha em atenção que os termos EmuNAND e RedNAND referem-se a maneiras ligeiramente diferentes do [mesmo conceito](http://3dbrew.org/wiki/NAND_Redirection).
 
-#### What you need
+#### O que é necessário
 
-* An existing EmuNAND or RedNAND
-* Have completed [Part 3 - arm9loaderhax](Part-3-(arm9loaderhax)) up to the beginning of [Section IV - Restoring the System](Part-3-(arm9loaderhax)#section-iv---restoring-the-system)
-* The latest release of [EmuNAND9](https://github.com/d0k3/EmuNAND9/releases)
+* Uma EmuNAND ou RedNAND existente
+* Ter completado a [Parte 3 - arm9loaderhax](Parte-3-(arm9loaderhax)) até ao início da [Secção IV - Restaurar o Sistema](Parte-3-(arm9loaderhax)#secção-iv---restaurar-o-Sistema)
+* Versão mais recente do [EmuNAND9](https://github.com/d0k3/EmuNAND9/releases)
 
-#### Instructions
+#### Instruções
 
-1. Copy `EmuNAND9.bin` from the EmuNAND9 zip to the `/luma/payloads/` folder on your SD card and rename `EmuNAND9.bin` to `y_EmuNAND9.bin`
-2. Reinsert your SD card into your 3DS
-3. Open Hourglass9 from arm9loaderhax by holding (Start) on boot
-4. Go to "EmuNAND Backup/Restore", then select the "EmuNAND Backup" option to backup your RedNAND to `NAND_emu.bin`
-5. Press (B) to get back to the main menu
-6. Go to "SysNAND Backup/Restore", then select the "SysNAND Restore" option to restore your SysNAND from `NAND_emu.bin`
-7. Press (Select) to eject your SD card
-8. Put your SD card in your computer, then copy `NAND_emu.bin` and `NAND_emu.bin.sha` from the `/files9/` folder on your SD card to a safe location; make backups in multiple locations; this backup will save you from a brick if anything goes wrong in the future **(Your backup should match one of the sizes on [this](NAND-Size) page; if it does not, you should delete it and make a new one!)**
-9. Delete `NAND_emu.bin` from the `/files9/` folder on your SD card after copying it
-10. **Backup every file on your SD card to a folder on your computer, all files will be deleted in the next step**
-11. Reinsert your SD card into your 3DS
-12. Press (Start) to reboot while holding (Y) to open EmuNAND9
-13. Go to "SD Format Options", then "Format SD..."
-14. Select the "Format SD (No EmuNAND)" option
-15. Press Select on the main menu to eject your SD card
-16. Put your SD card in your computer, then copy all your files back into it
-13. Navigate to `/Nintendo 3DS/(32 Character ID)/(32 Character ID)/extdata/` on your SD card
-    + EUR Region: Delete `00000098`
-    + JPN Region: Delete `00000082`
-    + USA Region: Delete `0000008f`
-14. Reinsert your SD card into your 3DS and boot
-12. If you still get a black screen after downgrading and deleting the folder, [follow this troubleshooting guide](Troubleshooting#ts_sys_down)
+1. Copie o `EmuNAND9.bin` do ficheiro zip do EmuNAND9 para a pasta `/luma/payloads/` no seu cartão SD e renomei-o para  `y_EmuNAND9.bin`
+2. Reinsira o seu cartão SD na sua 3DS
+3. Abra o Hourglass9 a partir do arm9loaderhax, pressionando Start quando liga a consola
+4. Vá a "EmuNAND Backup/Restore", e depois selecione a opção "EmuNAND Backup" para fazer backup da sua RedNAND para  `NAND_emu.bin`
+5. Pressione B para voltar ao menu principal
+6. Vá a "SysNAND Backup/Restore", e depois selecione a opção "SysNAND Restore" para restaurar a sua SysNAND a partir do  `NAND_emu.bin`
+7. Pressione Select para ejetar o seu cartão SD
+8. Coloque o cartão SD no seu computador, depois copie `NAND_emu.bin` e `NAND_emu.bin.sha` da pasta `/files9/` no seu cartão SD para um local seguro;faça backups em vários locais; este backup vai salvá-lo de um bloqueio da consola se algo correr mal no futuro **(O seu backup deve corresponder a um dos tamanhos [nesta](Tamanho-da-NAND) página; se não corresponder, apague-o e faça um novo!)**
+9. Apague o ficheiro `NAND_emu.bin` da pasta `/files9/` no seu cartão SD depois de copiado
+10. **Faça backup de todos os ficheiros no seu cartão SD para uma pasta no seu computador, todos os ficheiros irão ser apagados no próximo passo**
+11. Reinsira o seu cartão SD na sua 3DS
+12. Pressione Start para reiniciar enquanto mantém pressionando o botão Y para abrir o EmuNAND9
+13. Vá a  "SD Format Options", e depois "Format SD..."
+14. Selecione a opção "Format SD (No EmuNAND)"
+15. Pressione Select no menu principal para ejetar o seu cartão SD
+16. Coloque o cartão SD no seu computador e copie todos os ficheiros de volta
+13. Navegue até `/Nintendo 3DS/(ID de 32 caracteres)/(ID de 32 caracteres)/extdata/` no seu cartão SD
+    + Região EUR: Apague `00000098`
+    + Região JPN: Apague `00000082`
+    + Região USA: Apague `0000008f`
+14. Reinsira o seu cartão SD na sua 3DS e inicie a consola
+12. Se ainda tiver um ecrã preto após fazer downgrade e apagar a pasta, [siga este guia de resolução de problemas](Resolucao-de-Problemas#ts_sys_down)
 
-Continue from [Part 3 - arm9loaderhax - Section V - Injecting FBI](Part-3-(arm9loaderhax)#section-v---removing-rednand-from-your-sd)
+Continue a partir da [Parte 3 - arm9loaderhax - Secção V - Injetar o FBI](Parte-3-(arm9loaderhax)#secção-v---Remover-a-rednand-do-seu-cartão-sd)
