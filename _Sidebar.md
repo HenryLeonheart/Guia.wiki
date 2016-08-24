@@ -1,6 +1,6 @@
 [Home](https://github.com/HenryLeonheart/Guia/wiki)    
 [Perguntas Frequentes](Perguntas-Frequentes)    
-[Troubleshooting](Troubleshooting)   
+[Resolução de Problemas](Resolucao-de-Problemas)   
 
 [OTP Info](OTP-Info)    
 [NAND Size](NAND-Size)    
@@ -14,5 +14,5 @@
 [Region Changing](Region-Changing)     
 [Updating arm9loaderhax](Updating-arm9loaderhax/)    
 
-[Donations](Donations)    
-[Credits](Credits)    
+[Donativos](Donativos)    
+[Créditos](Creditos)    
