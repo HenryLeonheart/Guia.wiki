@@ -25,16 +25,16 @@ During this process, we also setup programs such as the following:
 
 #### What you need
 
-* <a href="https://plailect.github.io/Guide/data_input_v2.torrent" target="_blank">data_input_v2.zip</a> ([mirror](https://mega.nz/#!RwUDVL5T!65gKJHAAVFk3R0jCA7zRFC5q5QTsL5CLoRUoqhET-WI)) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDaU53U0MtSHlkTDA))
-* <a href="https://plailect.github.io/Guide/aeskeydb.torrent" target="_blank">aeskeydb.bin</a> ([mirror](https://mega.nz/#!Y5UEyIJb!_FLHUUqjtfLaez8FNEM3tG7NHWrkkwmyj93ZNUeOUxI)) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDTm5VZW1ZcHZ1NzQ))
-* The latest release of [arm9loaderhax](https://github.com/AuroraWright/arm9loaderhax/releases) *(noscreeninit)*   
-* The latest release of [Luma3DS](https://github.com/AuroraWright/Luma3DS/releases) *(regular version, __not__ "dev")*
-* The latest release of [SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases)
+* <a href="https://plailect.github.io/Guide/data_input_v2.torrent" target="_blank">data_input_v2.zip</a> ([mirror](https://mega.nz/#!RwUDVL5T!65gKJHAAVFk3R0jCA7zRFC5q5QTsL5CLoRUoqhET-WI)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDaU53U0MtSHlkTDA))
+* <a href="https://plailect.github.io/Guide/aeskeydb.torrent" target="_blank">aeskeydb.bin</a> ([mirror](https://mega.nz/#!Y5UEyIJb!_FLHUUqjtfLaez8FNEM3tG7NHWrkkwmyj93ZNUeOUxI)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDTm5VZW1ZcHZ1NzQ))
+* The latest release of [arm9loaderhax](https://github.com/AuroraWright/arm9loaderhax/releases/latest) *(noscreeninit)*   
+* The latest release of [Luma3DS](https://github.com/AuroraWright/Luma3DS/releases/latest) *(regular version, __not__ "dev")*
+* The latest release of [SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases/latest)
 * The latest version of [Universal Inject Generator](https://github.com/d0k3/Universal-Inject-Generator/archive/master.zip)
-* The latest release of [hblauncher_loader](https://github.com/yellows8/hblauncher_loader/releases)
-* The latest release of [Hourglass9](https://github.com/d0k3/Hourglass9/releases)
-* The latest release of [Luma3DS Updater](https://github.com/Hamcha/lumaupdate/releases)
-* The latest release of [DspDump](https://github.com/Cruel/DspDump/releases)
+* The latest release of [hblauncher_loader](https://github.com/yellows8/hblauncher_loader/releases/latest)
+* The latest release of [Hourglass9](https://github.com/d0k3/Hourglass9/releases/latest)
+* The latest release of [Luma3DS Updater](https://github.com/Hamcha/lumaupdate/releases/latest)
+* The latest release of [DspDump](https://github.com/Cruel/DspDump/releases/latest)
 * The latest release of [FBI](https://github.com/Steveice10/FBI/releases/)
 * The Homebrew [Starter Kit](http://smealum.github.io/ninjhax2/starter.zip)
 
@@ -46,7 +46,7 @@ During this process, we also setup programs such as the following:
 1. Create a folder named `cias` on the root of your SD card if it does not already exist
 3. Delete the `3ds` folder from the root of your SD card if it exists
 1. Copy the contents of the `starter` folder in `starter.zip` to the root of your SD card    
-2. Copy `NANDmin.bin` and `NANDmin.bin.sha` to the `/files9/` folder on your SD card
+2. Ensure `NANDmin.bin` and `NANDmin.bin.sha` are in the `/files9/` folder on your SD card
 3. Copy the `a9lh` folder from `data_input_v2.zip` to the root of your SD Card
 3. Copy `payload_stage1.bin` and `payload_stage2.bin` from the arm9loaderhax zip to `a9lh` folder on your SD card
 2. Copy `arm11.bin` and `arm9.bin` from the SafeA9LHInstaller zip to the root of your SD card
@@ -69,6 +69,7 @@ During this process, we also setup programs such as the following:
 14. Press (Select) to Full Install
 15. The installer will now install arm9loaderhax on your device (this is very fast)
 18. For now, booting to a black screen or a message about `firmware.bin` is normal (Luma3DS cannot boot a 2.1.0 NAND), just continue with the instructions
+16. Shut down your console, hold the power button until it turns off if necessary
 18. Copy your console specific `OTP.bin` from the `/a9lh/` folder on your SD card to a safe location on your computer and back it up to multiple locations (such as online file storage), then reinsert your SD card your 2.1.0 3DS
 
 ##### Section III - Configuring Luma3DS
@@ -96,10 +97,13 @@ During this process, we also setup programs such as the following:
 2. Select "SysNAND Restore"
 3. Confirm and restore from `NANDmin.bin`
 6. Go to the main menu, then press (Select) to eject your SD card, then put it in your computer
-4. Navigate to `/Nintendo 3DS/(32 Character ID)/(32 Character ID)/extdata/` on your SD card
+4. Navigate to `/Nintendo 3DS/(32 Character ID)/(32 Character ID)/extdata/00000000/` on your SD card
     + EUR Region: Delete `00000098`
     + JPN Region: Delete `00000082`
     + USA Region: Delete `0000008f`
+4. If are on a 3.X or 4.X NAND, copy the following firmware file to `/luma/`
+    + New 3DS: [`firmware.bin`](https://mega.nz/#!U91yCaoR!JU1lB8ZqlihyHXcUCwQs95X4-xIzCF8au3RVq8CbKQw) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDdm9wODhtUDRVMjg))
+    + Old 3DS: [`firmware.bin`](https://mega.nz/#!5hsSTK6Q!u3o0qQ8BTcnEXj11kHizg3yKXPxH-JXGNBlKi22YrO0) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDQU9DOXZFenRqaXc))
 6. Reinsert your SD card into your 3DS
 4. Your device should now be able to boot properly once more.
   + If you get a black screen, [follow this troubleshooting guide](Troubleshooting#ts_sys_a9lh)
@@ -122,6 +126,7 @@ During this process, we also setup programs such as the following:
 ##### Section VI - Finalizing setup
 
 6. Update your CFW SysNAND to the latest version using system settings (if it is not already)
+    + If you copied a `firmware.bin` to `/luma/` earlier, delete it after updating or you won't be able to boot
 8. Open Health and Safety (which is now FBI)
 9. Select "SD"
 9. Select "cias"
@@ -146,7 +151,7 @@ You can now hold (Start) on boot to launch Hourglass9, an arm9loaderhax safe mul
 
 You can update your arm9loaderhax installation in the future by following the instructions on the [Updating arm9loaderhax](Updating-arm9loaderhax/) page.
 
-To use [NTR CFW](https://github.com/44670/BootNTR/), get `ntr.bin` from the appropriate zip on [this](https://github.com/44670/BootNTR/releases) page and copy it to the root of your SD card, then install `BootNTR.cia` from [this](https://github.com/astronautlevel2/BootNTR/releases/) page.
+To use [NTR CFW](https://github.com/44670/BootNTR/), get `ntr.bin` from the appropriate zip on [this](https://github.com/44670/BootNTR/releases/latest) page and copy it to the root of your SD card, then install `BootNTR.cia` from [this](https://github.com/astronautlevel2/BootNTR/releases/) page.
 
 Keep your `NANDmin.bin` file, it can be restored by Hourglass9 to save you from a brick in the future.
 
