@@ -17,4 +17,4 @@ Se já tem a sua 3DS hackeada e tem uma configuração com RedNAND, este guia li
 Isto **não** vai atualizar o browser do seus sistema ou instalar um browser se não tiver um. Isto vai **apenas**
  atualizar a versão atual do sistema *(por exemplo de 2.1.0.0 para 6.0.0-0)*. O último número *(o -0)* **não** muda.
 
-Pode agora continuar a partir da [Parte 1 (Homebrew)](Parte-1-(Decrypt9)).
+Pode agora continuar a partir da [Parte 1 (Decrypt9)](Parte-1-(Decrypt9)).
