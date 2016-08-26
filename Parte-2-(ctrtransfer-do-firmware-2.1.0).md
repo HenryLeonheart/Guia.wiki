@@ -4,7 +4,7 @@ Se fez um downgrade para 2.1.0 na *New 3DS** ou **2DS** e **deixou o switch de C
 
 ___
 
-#### Descrição dos passos
+#### Visão geral dos passos
 
 O OTP é uma região única que gera as chaves especificas da consola mas ainda não se sabe como.
 
