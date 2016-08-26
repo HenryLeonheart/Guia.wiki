@@ -6,17 +6,17 @@ ___
 
 #### Descrição dos passos
 
-The OTP is a console unique region from which console specific keys seem to be derived, although it is unknown how.
+O OTP é uma região única que gera as chaves especificas da consola mas ainda não se sabe como.
 
-The OTP is a requirement to use arm9loaderhax, which gets you, among other things, 100% boot rate and very early ARM9 kernel access allowing you to unbrick yourself without a hardmod and use other awesome tools.
+O OTP é um requisito para usar o arm9laoderhax, que lhe permite, entre várias coisas, um arranque 100% das vezes perfeito, acesso rápido ao kernel ARM9 que permite desbloquear a consola sem um hardmod e usar outras ferramentas fantásticas.
 
-Since version 3.0, the OTP is locked out early in sysNAND boot. There is a New 3DS only exploit that works on 9.6, but it requires extra hardware. The solution we are using is to flash a 2.1.0 [CTRNAND](https://www.3dbrew.org/wiki/Flash_Filesystem#CTR_partition) partition and firmware to the device, allowing us to retrieve the OTP.
+Desde a versão 3.0.0 que o OTP foi selado no arranque da SysNAND. Existe uma vulnerabilidade para a New 3DS que funciona na versão 9.6 mas requer hardware extra. A solução que está a ser usada é flashar uma partição[CTRNAND](https://www.3dbrew.org/wiki/Flash_Filesystem#CTR_partition) da versão 2.1.0 do firmware na consola, o que nos permite recuperar o OTP.
 
 Mais informações [aqui](Informacoes-sobre-o-OTP) e [aqui](https://3dbrew.org/wiki/OTP_Registers).
 
-In this section, we will be flashing your console's [CTRNAND](https://www.3dbrew.org/wiki/Flash_Filesystem#CTR_partition) partition to 2.1.0 in order to take advantage of an oversight in 2.1.0 for the purpose of extracting the [OTP](OTP-Info) unique to your console. This OTP file is required to install arm9loaderhax, and **cannot** be shared with other consoles.
+Nesta secção iremos flashar a partição [CTRNAND](https://www.3dbrew.org/wiki/Flash_Filesystem#CTR_partition) da versão 2.1.0 do firmware para tirar partido de um lapso da Nintendo na versão 2.1.0 com o propósito de extrair o [OTP](Informacoes-sobre-o-OTP) único da sua consola. Este ficheiro OTP é necessário para instalar o arm9loaderhax e **NÃO** pode ser usada em outras consolas.
 
-This is accomplished by installing a premade ctrtransfer image containing 2.1.0, copying your console specific files (such as `moveable.sed` and `SecureInfo_A`) to it, then fixing the title databases. On New 3DS, it also swaps CTRNAND's encryption slot and installs an Old 3DS NCSD header to NAND, allowing it to boot the Old 3DS only 2.1.0 firmware.
+Isto é feito através de instalar uma imagem ctrtransfer pré-feita que contém o firmware 2.1.0, copiar os ficheiros específicos da sua consola (como os ficheiros `moveable.sed` e `SecureInfo_A`) para lá e reparar a base de dados de títulos. Na New 3DS, a slot de encriptação da CTRNAND é também trocada e instala um cabeçalho NCSD para a NAND, que permite que inicie o firmware 2.1.0 que é exclusivo da Old 3DS.
 
 #### O que é necessário
 
