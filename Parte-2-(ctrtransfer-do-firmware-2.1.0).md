@@ -35,7 +35,7 @@ Deve ter o Decrypt9 para estes passos. Se não tem o Decrypt9, siga a [Parte 1 -
 2. Reinsira o seu cartão SD na 3DS
 3. Vá a "SysNAND Options", depois "CTRNAND Transfer" e por fim "Auto CTRNAND Transfer"
 4. Selecione a imagem ctrtransfer 2.1.0 quando pedido, pressionando A
-5. **Faça backup da SysNAND para **`NANDmin.bin`** quando pedido, pressionando A**
+5. **Faça backup da SysNAND para `NANDmin.bin` quando pedido, pressionando A**
      + Se não tem espaço suficiente e isto é ignorado, pode continuar com as instruções; A Parte 3 tem em conta esta possibilidade
 6. Permita que o processo de transferência procedo automaticamente. isto pode demorar algum tempo
 7. Assim que a transferência esteja completa, pressione Select para ejetar o seu cartão SD
