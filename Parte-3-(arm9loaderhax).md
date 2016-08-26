@@ -1,64 +1,64 @@
-**You cannot use another console's OTP or you will brick GUARANTEED.**
+**Não pode usar o OTP de outra consola ou vai bloquear a consola GARANTIDAMENTE.**
 
-The final Step of this guide is to install arm9loaderhax and setup Luma3DS to run just milliseconds into the boot. This is accomplished by using SafeA9LHInstaller by [AuroraWright](https://github.com/AuroraWright/).
+O passo final deste guia é instalar o Arm9LoaderHax e configurar o Luma3DS para executar milissegundos após o iniciar da consola. Isto é feito com o SafeA9LHInstaller da [AuroraWright](https://github.com/AuroraWright/).
 
-This will install [AuroraWright's Fork](https://github.com/AuroraWright/arm9loaderhax) of arm9loaderhax.
+Isto vai instalar a versão do Arm9LoaderHax da [AuroraWright](https://github.com/AuroraWright/arm9loaderhax)
 
-We will also setup the ability to launch payloads from arm9loaderhax, giving us the ability to unbrick our SysNAND from situations that would normally brick us by restoring from backup.
+Também vão ser configurados alguns payloads para usar com o arm9loaderhax, o que nos permite recuperar a consola de algum bloqueio na SysNAND.
 
-#### Overview of steps
+#### Visão geral dos passos
 
-In this section, we will go through the process that all the other steps have led up to: actually installing arm9loaderhax.
+Nesta secção, chegamos ao culminar de todo o processo feito até agora: instalar o arm9loaderhax.
 
-This is nearly the best possible kind of device exploit because it is permanently installable into the NAND firm partitions, and runs before most of the OS loads, allowing it to not only work on *all* versions once installed, but also protect itself and recover from most situations that would brick a non-a9lhax 3DS such as a nonfunctional home menu or bad title install.
+Este é quase o melhor exploit no dispositivo que se pode ter porque é instalável permanentemente nas partições FIRM  da NAND e é executado muito antes do sistema operativo iniciar, permitindo não só que funcione em _todas_ as versões instaladas como também proteger e recuperar de quase todas as situações que poderiam causar um bloqueio da consola numa consola sem o a9lh como um menu principal não funcional ou um título não instalado corretamente.
 
-The file `arm9loaderhax.bin` is what is launched by arm9loaderhax itself after it finishes loading off of NAND, and can be any valid arm9 payload. This file can be replaced at any time, although Luma3DS allows for the launch of other arm9 payloads by holding buttons on boot.
+O ficheiro `arm9loaderhax.bin` é o que é executado pelo arm9loaderhax depois de ser carregado pela NAND e pode ser qualquer payload válido arm9. Este ficheiro pode ser substituido a qualquer altura, no entanto o Luma3DS permite a execução de outros payloads através do pressionar de um botão.
 
-In this case, we use Luma3DS by [AuroraWright](https://github.com/AuroraWright/) to boot a patched SysNAND directly, allowing us to completely bypass the need for any kind of RedNAND, vastly simplifying the usage of a hacked 3DS in addition to saving SD card space.
+Neste caso vai ser usado o Luma3DS da [AuroraWright](https://github.com/AuroraWright/) para abrir a SysNAND modificada diretamente, o que permite dar a volta à necessidade de utilizar uma RedNAND, simplificando o processo de usar uma 3DS hackeada e também poupando espaço no cartão SD.
 
 Once arm9loaderhax is installed and Luma3DS is setup with the correct options, we then restore our previous backup.
 
-During this process, we also setup programs such as the following:
-+  **FBI** *(installs CIA formatted games and applications)*
-+  **Luma3DS Updater** *(updates our CFW installation easily)*
-+  **Hourglass9** *(multipurpose tool which can do NAND and cartridge functions)*
+Durante este processo, também vão ser configurados alguns programas como:
+* **FBI** _(instala CIAs de jogos e aplicações)_
+* **Luma3DS Updater** _(atualiza o CFW facilmente)_
+* **Hourglass9** _(permite restaurar as NANDs e outros antes do arranque do SO e permite recuperar de bloqueios da consola como também descarregar cartuchos)_
 
-#### What you need
+#### O que é necessário
 
 * <a href="https://plailect.github.io/Guide/data_input_v2.torrent" target="_blank">data_input_v2.zip</a> ([mirror](https://mega.nz/#!RwUDVL5T!65gKJHAAVFk3R0jCA7zRFC5q5QTsL5CLoRUoqhET-WI)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDaU53U0MtSHlkTDA))
 * <a href="https://plailect.github.io/Guide/aeskeydb.torrent" target="_blank">aeskeydb.bin</a> ([mirror](https://mega.nz/#!Y5UEyIJb!_FLHUUqjtfLaez8FNEM3tG7NHWrkkwmyj93ZNUeOUxI)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDTm5VZW1ZcHZ1NzQ))
-* The latest release of [arm9loaderhax](https://github.com/AuroraWright/arm9loaderhax/releases/latest) *(noscreeninit)*   
-* The latest release of [Luma3DS](https://github.com/AuroraWright/Luma3DS/releases/latest) *(regular version, __not__ "dev")*
-* The latest release of [SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases/latest)
-* The latest version of [Universal Inject Generator](https://github.com/d0k3/Universal-Inject-Generator/archive/master.zip)
-* The latest release of [hblauncher_loader](https://github.com/yellows8/hblauncher_loader/releases/latest)
-* The latest release of [Hourglass9](https://github.com/d0k3/Hourglass9/releases/latest)
-* The latest release of [Luma3DS Updater](https://github.com/Hamcha/lumaupdate/releases/latest)
-* The latest release of [DspDump](https://github.com/Cruel/DspDump/releases/latest)
-* The latest release of [FBI](https://github.com/Steveice10/FBI/releases/)
-* The Homebrew [Starter Kit](http://smealum.github.io/ninjhax2/starter.zip)
+* Versão mais recente do [arm9loaderhax](https://github.com/AuroraWright/arm9loaderhax/releases)  
+* Versão mais recente do [Luma3DS](https://github.com/AuroraWright/Luma3DS/releases)
+* Versão mais recente do [SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases)
+* Versão mais recente do [Universal Inject Generator](https://github.com/d0k3/Universal-Inject-Generator/archive/master.zip)
+* Versão mais recente do [hblauncher_loader](https://github.com/yellows8/hblauncher_loader/releases)
+* Versão mais recente do [Hourglass9](https://github.com/d0k3/Hourglass9/releases)
+* Versão mais recente do [Luma3DS Updater](https://github.com/Hamcha/lumaupdate/releases)
+* Versão mais recente do [DspDump](https://github.com/Cruel/DspDump/releases)
+* Versão mais recente do [FBI](https://github.com/Steveice10/FBI/releases/)
+* Versão mais recente do [Starter Kit](http://smealum.github.io/ninjhax2/starter.zip) de Homebrew
 
-#### Instructions
+#### Instruções
 
-##### Section I - Prep work
+##### Secção I - Trabalho Preparatório
 
-1. **Copy the `/files9/` folder on your SD card to a safe location on your computer and back them up to multiple locations (such as online file storage); the files inside could save you from total data loss if your break your system**
+1. **Copie a pasta `/files9/` do seu cartão SD para um local seguro no seu computador e faça backup em vários locais (como por exemplo em sites de armazenamento na nuvem); Eles podem salvá-lo de uma perda total de dados**
 1. Create a folder named `cias` on the root of your SD card if it does not already exist
-3. Delete the `3ds` folder from the root of your SD card if it exists
-1. Copy the contents of the `starter` folder in `starter.zip` to the root of your SD card    
-2. Ensure `NANDmin.bin` and `NANDmin.bin.sha` are in the `/files9/` folder on your SD card
-3. Copy the `a9lh` folder from `data_input_v2.zip` to the root of your SD Card
-3. Copy `payload_stage1.bin` and `payload_stage2.bin` from the arm9loaderhax zip to `a9lh` folder on your SD card
-2. Copy `arm11.bin` and `arm9.bin` from the SafeA9LHInstaller zip to the root of your SD card
-3. Copy `hblauncher_loader.cia` from the hblauncher_loader zip to the `/cias/` folder on your SD card
-4. Copy `lumaupdater.cia` from the Luma3DS Updater zip to the `/cias/` folder on your SD card
-2. Copy `FBI.cia` from the FBI zip to the `/cias/` folder on your SD card
-1. Copy `arm9loaderhax.bin` from the Luma3DS zip to the root of your SD card
-2. Create a folder named `luma` on the root of your SD card
-3. Create a folder named `payloads` in the `luma` folder on your SD card
-7. Copy `Hourglass9.bin` from the Hourglass9 zip to the `/luma/payloads/` folder on your SD card and rename `Hourglass9.bin` to `start_Hourglass9.bin`
-1. Copy `aeskeydb.bin` to the `/files9/` folder on your SD card
-2. Copy `DspDump.3dsx` to the `/3ds/` folder on your SD card
+3. Apague a pasta `3ds` da raíz do cartão SD
+1. Copie os conteúdos da pasta `starter` do zip do `starter.zip` para a raíz do cartão SD  
+2. Tenha a certeza que os ficheiros`NANDmin.bin` e `NANDmin.bin.sha` estão na pasta `/files9/` do seu cartão SD
+3. Copie a pasta `a9lh` do `data_input_v2.zip` para a raíz do cartão SD
+3. Copie os ficheiros `payload_stage1.bin` e `payload_stage2.bin` do ficheiro zip do arm9loaderhax para a pasta `a9lh` na raíz do cartão SD
+2. Copie os ficheiros `arm11.bin` e `arm9.bin` do ficheiro zip do SafeA9LHInstaller zip para a raíz do cartão SD
+3. Copie o `hblauncher_loader.cia` do zip do `hblauncher_loader` para a pasta `/cias/` no seu cartão SD
+4. Copie o `lumaupdater.cia` do zip do Luma3DS Updater para a pasta `/cias/` no seu cartão SD
+2. Copie o `FBI.cia` do zip do FBI para a pasta `/cias/` no seu cartão SD
+1. Copie o `arm9loaderhax.bin` e a pasta `luma` do zip do Luma3DS para a raíz do cartão SD
+2. Crie uma pasta chamada `luma` na raíz do cartão SD
+3. Crie uma pasta chamada `payloads` dentro da pasta `luma` no seu cartão SD
+13. Copie o `Hourglass9.bin`do zip do Hourglass9 para a pasta `/luma/payloads/` no seu cartão SD e renomeie o ficheiro `Hourglass9.bin` para `start_Hourglass9.bin`
+1. Copie o ficheiro `aeskeydb.bin` para a pasta `/files9/` do seu cartão SD
+2. Copie o ficheiro `DspDump.3dsx` para a pasta `/3ds/` do seu cartão SD
 
 ##### Section II - Installing arm9loaderhax
 
@@ -101,7 +101,7 @@ During this process, we also setup programs such as the following:
     + EUR Region: Delete `00000098`
     + JPN Region: Delete `00000082`
     + USA Region: Delete `0000008f`
-4. If are on a 3.X or 4.X NAND, copy the following firmware file to `/luma/`
+4. If you started Part 1 with a 3.X or 4.X NAND, copy the following firmware file to `/luma/`
     + New 3DS: [`firmware.bin`](https://mega.nz/#!U91yCaoR!JU1lB8ZqlihyHXcUCwQs95X4-xIzCF8au3RVq8CbKQw) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDdm9wODhtUDRVMjg))
     + Old 3DS: [`firmware.bin`](https://mega.nz/#!5hsSTK6Q!u3o0qQ8BTcnEXj11kHizg3yKXPxH-JXGNBlKi22YrO0) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDQU9DOXZFenRqaXc))
 6. Reinsert your SD card into your 3DS
@@ -109,19 +109,19 @@ During this process, we also setup programs such as the following:
   + If you get a black screen, [follow this troubleshooting guide](Troubleshooting#ts_sys_a9lh)
   + If you do not have any usable NAND backups, [follow 9.2.0 ctrtransfer](9.2.0-ctrtransfer) starting on Step 4
 
-##### Section V - Injecting FBI
+##### Secção V - Injetar o FBI
 
-**If you restored an EmuNAND or RedNAND that already contains FBI as part of the last section, you can skip this section.**
+**Se restaurou uma EmuNAND ou RedNAND que já contenha o FBI, pode passar esta secção á frente.**
 
-1. Open Hourglass9 from arm9loaderhax by holding (Start) on boot
-11. Go to "SysNAND Backup/Restore", then select the "Health&Safety Dump" option to dump Health & Safety to `hs.app` **(you can use Up and Down / Left and Right to change the name)**
-12. Press (Select) to eject your SD card, then put it in your computer
-13. Extract Universal Inject Generator, then copy both `hs.app` from your SD card and `FBI.cia` from the FBI zip to the `input` folder
-14. Double click `go.bat` *(or execute `go.sh` with Terminal on Linux, or double click `Mac_inject_launcher.app` on Mac)*
-15. Copy `FBI_inject_with_banner.app` to the `/files9/` folder on your SD card and reinsert your SD card into your 3DS
-16. Press (B), then go to "SysNAND Backup/Restore", then select the "Health&Safety Inject" option
-17. Press down once to select `FBI_inject_with_banner.app`, then press (A) and confirm to inject
-18. Go to the main menu, then press (Start) to reboot
+1. Abra o Hourglass9 a partir do arm9loaderhax ao pressionar o botão Start quando arranca a consola
+11. Vá à opção "SysNAND Backup/Restore" e depois escolha a opção "Health&Safety Dump" para descarregar o ficheiro `hs.app` da aplicação de Saúde e Segurança **(Pode usar o botão para Cima / Baixo e Esquerda / Direita para mudar o nome)**
+3. Pressione Select para ejetar o cartão SD e colocá-lo no computador
+4. Extraia o Universal Inject Generator e copie o ficheiro `hs.app` do cartão SD e o `FBI.cia` do zip do FBI para a pasta `input`
+5. Faça duplo clique no ficheiro `go.bat` *(ou execute o ficheiro `go.sh` com o Terminal no Linux, ou faça duplo cliqueno ficheiro `Mac_inject_launcher.app` no Mac)*
+6. Copie o ficheiro `FBI_inject_with_banner.app` para a raíz do cartão SD e reinsira o cartão na 3DS
+7. Pressione B e depois vá a "SysNAND Backup/Restore" e depois escolha a opção "Health&Safety Inject"
+8. Pressione para baixo e selecione `FBI_inject_with_banner.app`, depois pressione A para injetar
+9. Vá ao menu principal e pressione Start para reiniciar
 
 ##### Section VI - Finalizing setup
 
@@ -142,21 +142,21 @@ During this process, we also setup programs such as the following:
 16. Select `hs.app` (the original one that doesn't contain FBI), then press (A) and confirm to inject
 17. Press (Start) on the main menu to reboot!
 
-You can now use Luma3DS Updater to update your Luma3DS to the latest version just by opening it and pressing (A). *(This is not the same thing as a System Update; it just downloads and extracts the newest Luma3DS files)*
+Pode usar o Luma3DS Updater para atualizar o Luma3DS para a versão mais atualizada bastando para isso abrir e pressionar o botão A _(isto não é o mesmo que uma atualização do sistema; só descarrega e extrai os novos ficheiros do Luma3DS)_
 
-You will no longer be able to boot without the SD card in, that is normal.    
-You will now boot a Custom Firmware based SysNAND by default.    
-You can now hold (Select) on boot to launch the Luma3DS configuration menu.    
-You can now hold (Start) on boot to launch Hourglass9, an arm9loaderhax safe multipurpose NAND and cartridge tool.     
++ Já não poderá iniciar a consola sem o cartão SD. É normal.
++ Agora irá sempre iniciar a consola na SysNAND com um Firmware Personalizado por defeito.
++ Pode carregar no Select quando liga a consola para iniciar o menu de configuração do Luma3DS.
++ Pode carregar no Start quando liga a consola para iniciar o Hourglass9, uma ferramenta completa da NAND. 
 
-You can update your arm9loaderhax installation in the future by following the instructions on the [Updating arm9loaderhax](Updating-arm9loaderhax/) page.
+Pode atualizar a sua instalação do arm9loaderhax no futuro seguindo as seguintes instruões na página para [atualizar o arm9loaderhax](https://github.com/HenryLeonheart/Guide_Portuguese/wiki/Atualizar-o-Arm9LoaderHax)
 
-To use [NTR CFW](https://github.com/44670/BootNTR/), get `ntr.bin` from the appropriate zip on [this](https://github.com/44670/BootNTR/releases/latest) page and copy it to the root of your SD card, then install `BootNTR.cia` from [this](https://github.com/astronautlevel2/BootNTR/releases/) page.
+Para utilizar o NTR CFW, descarregue o `ntr.bin` [desta](https://github.com/44670/BootNTR/releases) página e copie o ficheiro para a raíz do cartão SD, depois instale o BootNTR.bin [desta](https://github.com/astronautlevel2/BootNTR/releases/) página.
 
-Keep your `NANDmin.bin` file, it can be restored by Hourglass9 to save you from a brick in the future.
+Mantenha o seu ficheiro `NANDmin.bin`, este pode ser usado para restaurar a sua consola de um bloquio no futuro através do Hourglass9.
 
-You can remove your NAND backups from `/files9/` as long as you still have them backed up to a safe location.
+Pode remover os backups da NAND da pasta `/files9/` desde que os tenha guardado noutros locais seguros anteriormente.
 
-You can remove any extra files from the root of the SD card that are not in the image.    
+Pode remover quaisquer ficheiros que estejam no cartão SD que não estejam nesta página.   
 
 ![SD Card](https://i.imgur.com/YybGKY3.png)
