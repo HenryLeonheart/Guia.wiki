@@ -15,7 +15,6 @@ Estes passos também vão atualizar os vários payloads e a base de dados de cha
 * Versão mais recente do [SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases)
 * Versão mais recente do [Hourglass9](https://github.com/d0k3/Hourglass9/releases)
 * Versão mais recente do [EmuNAND9](https://github.com/d0k3/EmuNAND9/releases)
-* Versão mais recente do [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases)
 
 #### Instruções
 
@@ -25,14 +24,13 @@ Estes passos também vão atualizar os vários payloads e a base de dados de cha
 2. Copie o ficheiro `aeskeydb.bin` para a pasta `/files9/` do seu cartão SD
 3. Copie o ficheiro `Hourglass9.bin` do zip do Hourglass9 para a pasta `/luma/payloads/` que se encontra no seu cartão SD e renomeio o ficheiro para `start_Hourglass9.bin`
 4. Copie o ficheiro `EmuNAND9.bin` do zip do EmuNAND9 para a pasta `/luma/payloads/` que se encontra no seu cartão SD e renomeio o ficheiro para `y_EmuNAND9.bin`
-5. Copie o ficheiro `Decrypt9WIP.bin` do zip do Decrypt9WIP para a pasta `/luma/payloads/` que se encontra no seu cartão SD e renomeio o ficheiro para `x_Decrypt9WIP.bin`
-6. Copie o ficheiro `arm9loaderhax.bin` do zip do SafeA9LHInstaller para a pasta `/luma/payloads/` que se encontra no seu cartão SD e renomeio o ficheiro para `down_safea9lhinstaller.bin`
-7. Copie a pasta `a9lh` do ficheiro zip `data_input_v2.zip` para a raíz do seu cartão SD
-8. Copie os ficheiros `payload_stage1.bin` e `payload_stage2.bin` do ficheiro zip do arm9loaderhax zip para a pasta `a9lh` no seu cartão SD
-9. Reinsira o cartão SD na sua 3DS
-10. Inicie a consola enquanto pressiona o botão para baixo do D-Pad
-11. Pressione Select para atualizar o arm9loaderhax
-12. Desligue a consola e coloque o cartão SD no seu computador
-13. Apague a pasta `a9lh` da raíz do seu cartão SD
-14. Apague o ficheiro `down_safea9lhinstaller.bin` da pasta `/luma/payloads`
-15. Reinsira o cartão SD na sua 3DS e inicie a consola
+5. Copie o ficheiro `arm9loaderhax.bin` do zip do SafeA9LHInstaller para a pasta `/luma/payloads/` que se encontra no seu cartão SD e renomeio o ficheiro para `down_safea9lhinstaller.bin`
+6. Copie a pasta `a9lh` do ficheiro zip `data_input_v2.zip` para a raíz do seu cartão SD
+7. Copie os ficheiros `payload_stage1.bin` e `payload_stage2.bin` do ficheiro zip do arm9loaderhax zip para a pasta `a9lh` no seu cartão SD
+8. Reinsira o cartão SD na sua 3DS
+9. Inicie a consola enquanto pressiona o botão para baixo do D-Pad
+10. Pressione Select para atualizar o arm9loaderhax
+11. Desligue a consola e coloque o cartão SD no seu computador
+12. Apague a pasta `a9lh` da raíz do seu cartão SD
+13. Apague o ficheiro `down_safea9lhinstaller.bin` da pasta `/luma/payloads`
+14. Reinsira o cartão SD na sua 3DS e inicie a consola
