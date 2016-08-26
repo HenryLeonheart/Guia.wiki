@@ -113,7 +113,7 @@ As Transferências de dados podem ser feitas apenas uma vez por semana.
 +    + Siga o resto das secções e depois o guia completo na **3DS #2**, espere uma semana e depois faça novamente Transferência de dados da **3DS #2** para a  **3DS #1** *(lembre-se que não pode transferir de uma New 3DS para uma Old 3DS)*
 +    + Vá às Definições da Consola e tente se conectar com o seu NNID inicial, depois ligue para a Nintendo e fale-lhes sobre o erro que teve
 3. Reinicie a **3DS #1** enquanto pressiona Start para iniciar Hourglass9
-4. Vá a "SysNAND Backup/Restore" e restaure a SysNAND a partir do backup `sysNAND-A9LHAX.bin`
+4. Vá a "SysNAND Backup/Restore" e restaure a SysNAND a partir do backup `NANDmin.bin`
 
 ##### Secção VI - Backup do firmware da 3DS #2
 
