@@ -1,7 +1,9 @@
 #### Última atualização do guia: `26/08/2016` (commit `52a2261` do guia do Plailect)
 (O guia ainda não está totalmente traduzido devido a falta de tempo mas o que falta está em inglês)
 
-##Se está a meio do guia antigo, pode acedê-lo clicando [aqui](https://github.com/HenryLeonheart/Guide_Portuguese_RedNAND).
+---
+
+###Se está a meio do guia antigo, pode acedê-lo clicando [aqui](https://github.com/HenryLeonheart/Guide_Portuguese_RedNAND).
 
 ####Este guia precisa da _sua_ ajuda para semear [estes](https://github.com/Plailect/Guide/archive/gh-pages.zip) torrents!
 
