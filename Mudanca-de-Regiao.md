@@ -45,32 +45,27 @@ ADepois deste processo, apenas as Old 3DS irão poder aceder à eShop depois de 
 
 ##### Secção II - Editar o SecureInfo
 
-13. Inicie o GodMode9 através do arm9loaderhax pressionando o botão para Cima
+1. Inicie o GodMode9 através do arm9loaderhax pressionando o botão para Cima
 **(Tenha MUITO cuidado com esta ferramenta, ela pode bloquear a sua consola se a manusear incorretamente, mesmo com o arm9loaderhax instalado!)**
-14. Navegue para `SYSNAND CTRNAND` -> `data` -> (ID de 32 caracteres) -> `sysdata` -> `00010038`
-15. Mantenha pressionado o botão R e depois pressione X no `00000000` para renomear este ficheiro
-16. Pressione o botão para Cima para mudar o nome para `10000000`
-17. Pressione A para guardar as mudanças
-18. Pressione A para desbloquear a escrita na SysNAND e depois pressione a combinação de teclas dada
-19. Navegue até ao menu principal
-20. Navegue até `SYSNAND CTRNAND` -> `rw` -> `sys`
-15. Pressione Y no ficheiro `SecureInfo_A` para copiá-lo
-16. Pressione Y para colar uma cópia do `SecureInfo_A`
-17. Selecione "Copy path(s)"
-19. Selecione "Choose new name"
-20. Use o D-Pad para renomear o ficheiro  para `SecureInfo_C`, pressionando A quando estiver pronto (substitua qualquer `SecureInfo_C` existente)
-21. Faça scroll até o `SecureInfo_C` que acabou de colar
-22. Pressione A no `SecureInfo_C` e selecione "Show in Hexeditor"
-23. Pressione A para continuar
-24. Pressione A para entrar no modo de edição
-25. Vá ao início da linha 00000100 e pressione A
-26. Mantenha carregado o botão A enquanto pressiona para Cima ou para Baixo no D-Pad para editar o número
-27. Vá ao inicio da linha 00000100 e mude o primeiro par de números para um dos seguintes pares que correspondem à *região que pretende mudar*:
+2. Navegue até `SYSNAND CTRNAND` -> `rw` -> `sys`
+3. Pressione Y no ficheiro `SecureInfo_A` para copiá-lo
+4. Pressione Y para colar uma cópia do `SecureInfo_A`
+5. Selecione "Copy path(s)"
+6. Pressione A para desbloquear a escrita na SysNAND e depois pressione a combinação de teclas dada
+7. Selecione "Choose new name"
+8. Use o D-Pad para renomear o ficheiro  para `SecureInfo_C`, pressionando A quando estiver pronto (substitua qualquer `SecureInfo_C` existente)
+9. Faça scroll até o `SecureInfo_C` que acabou de colar
+10. Pressione A no `SecureInfo_C` e selecione "Show in Hexeditor"
+11. Pressione A para continuar
+12. Pressione A para entrar no modo de edição
+13. Vá ao início da linha 00000100 e pressione A
+14. Mantenha carregado o botão A enquanto pressiona para Cima ou para Baixo no D-Pad para editar o número
+15. Vá ao inicio da linha 00000100 e mude o primeiro par de números para um dos seguintes pares que correspondem à *região que pretende mudar*:
     - "00" : JPN
     - "01" : USA
     - "02" : EUR
-28. Pressione B para sair do modo de edição e pressione B novamente para voltar ao diretório
-29. Deve ver um `SecureInfo_A` e um `SecureInfo_C` se tudo tiver sido feito corretamente (`SecureInfo_C` é usado em vez do `SecureInfo_A` quando usa o Luma3DS se detetar o ficheiro quando a consola inicia)
-30. Pressione Start para reiniciar
+16. Pressione B para sair do modo de edição e pressione B novamente para voltar ao diretório
+17. Deve ver um `SecureInfo_A` e um `SecureInfo_C` se tudo tiver sido feito corretamente (`SecureInfo_C` é usado em vez do `SecureInfo_A` quando usa o Luma3DS se detetar o ficheiro quando a consola inicia)
+18. Pressione Start para reiniciar
 
 Pode atualizar a sua consola agora para a versão mais recente no seu CFW SysNAND
