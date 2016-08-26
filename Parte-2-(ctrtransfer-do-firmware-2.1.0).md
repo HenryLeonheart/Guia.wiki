@@ -16,7 +16,7 @@ Mais informações [aqui](Informacoes-sobre-o-OTP) e [aqui](https://3dbrew.org/w
 
 Nesta secção iremos flashar a partição [CTRNAND](https://www.3dbrew.org/wiki/Flash_Filesystem#CTR_partition) da versão 2.1.0 do firmware para tirar partido de um lapso da Nintendo na versão 2.1.0 com o propósito de extrair o [OTP](Informacoes-sobre-o-OTP) único da sua consola. Este ficheiro OTP é necessário para instalar o arm9loaderhax e **NÃO** pode ser usada em outras consolas.
 
-Isto é feito através de instalar uma imagem ctrtransfer pré-feita que contém o firmware 2.1.0, copiar os ficheiros específicos da sua consola (como os ficheiros `moveable.sed` e `SecureInfo_A`) para lá e reparar a base de dados de títulos. Na New 3DS, a slot de encriptação da CTRNAND é também trocada e instala um cabeçalho NCSD para a NAND, que permite que inicie o firmware 2.1.0 que é exclusivo da Old 3DS.
+Isto é feito através de instalar uma [imagem ctrtansfer](https://www.reddit.com/r/3dshacks/comments/4zhe4a/)pré-feita que contém o firmware 2.1.0, copiar os ficheiros específicos da sua consola (como os ficheiros `moveable.sed` e `SecureInfo_A`) para lá e reparar a base de dados de títulos. Na New 3DS, a slot de encriptação da CTRNAND é também trocada e instala um cabeçalho NCSD para a NAND, que permite que inicie o firmware 2.1.0 que é exclusivo da Old 3DS.
 
 #### O que é necessário
 
@@ -33,14 +33,15 @@ Deve ter o Decrypt9 para estes passos. Se não tem o Decrypt9, siga a [Parte 1 -
 
 1. Copie o `.bin` e `.bin.sha` da versão 2.1.0 do zip do ctrtransfer para a pasta `/files9/` no seu cartão SD
 2. Reinsira o seu cartão SD na 3DS
-1. Vá a "SysNAND Options", depois "CTRNAND Transfer" e por fim "Auto CTRNAND Transfer"
-2. Selecione a imagem ctrtransfer 2.1.0 quando pedido, pressionando A
-2. **Faça backup da SysNAND para `NANDmin.bin` quando pedido, pressionando A**
-3. Permita que o processo de transferência procedo automaticamente. isto pode demorar algum tempo
-2. Assim que a transferência esteja completa, pressione Select para ejetar o seu cartão SD
-4. Apague a imagem ctrtransfer do firmware 2.1.0 da pasta /files9/ do seu cartão SD depois de copiada
-5. Deixe o cartão SD fora da sua 3DS
-6. Pressione Start para reiniciar a consola sem o cartão SD inserido
+3. Vá a "SysNAND Options", depois "CTRNAND Transfer" e por fim "Auto CTRNAND Transfer"
+4. Selecione a imagem ctrtransfer 2.1.0 quando pedido, pressionando A
+5. **Faça backup da SysNAND para `NANDmin.bin` quando pedido, pressionando A**
+     + Se não tem espaço suficiente e isto é ignorado, pode continuar com as instruções; A Parte 3 tem em conta esta possibilidade
+6. Permita que o processo de transferência procedo automaticamente. isto pode demorar algum tempo
+7. Assim que a transferência esteja completa, pressione Select para ejetar o seu cartão SD
+8. Apague a imagem ctrtransfer do firmware 2.1.0 da pasta /files9/ do seu cartão SD depois de copiada
+9. Deixe o cartão SD fora da sua 3DS
+10. Pressione Start para reiniciar a consola sem o cartão SD inserido
     + Pode inserir o cartão SD na versão 2.1 depois de a consola ter entrado no menu principal, mas não vai completar o processo de arranque completo se o inserir antes
 
 *(Distorções ou perda de cor do ecrã são normais para alguns dispositivos enquanto na versão 2.1.0, estes desaparecem depois de restaurar o seu backup.)*
