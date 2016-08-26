@@ -19,6 +19,22 @@ Copiou o ficheiro `arm9loaderhax.bin` errado para o seu cartão SD (só era supo
    1. Copie o ficheiro `arm9loaderhax.bin` do ficheiro zipado do Luma3DS para a raíz do cartão SD
    2. Reinicie e pressione Select para continuar
 
+## <a name="ts_safe_a9lh_screen" />O SafeA9LHInstaller mostra um ecrã distorcido/com erros
+Isto pode aconteer ocasionalmente, mas a razão é desconhecida. Os botões irão funcionar na mesma mas o ecrã irá ter um aspeto distorcido.
+
+1. Siga as instruções normalmente
+   1. Pressione Select e o arm9loaderhax irá ser instalado
+   2. A consola irá reiniciar
+
+## <a name="ts_dsiware" />Depois de fazer o downgrade via DSiWare, o meu save hackeado desapareceu
+
+1. Se não tem o jogo, vincule o NNID onde comprou o jogo na **3DS #2** e irá poder descarregar o jogo na **3DS #2**
+1. Na **3DS #1**, siga [Downgrade via DSiWare - Secção III - Instalar o save](Downgrade-via-DSiWare#secção-iii---instalar-o-save)
+3. Na **3DS #1**, vá às Definições da Consola, "Gestão de dados", "DSiWare", e copie o jogo DSiWare para o seu cartão SD
+4. Ou coloque o cartão SD da **3DS #1** na **3DS #2**, ou renomeie a pasta `Nintendo 3DS` no cartão SD da **3DS #2** e copie a pasta `Nintendo 3DS` do cartão SD da **3DS #1** para o cartão SD da **3DS #2**
+4. Na **3DS #2**, vá às Definições da Consola, "Gestão de dados", "DSiWare", e copie o jogo DSiWare para o seu cartão SD
+5. Coloque os cartões SD como estavam e continue com o Downgrade.
+
 ## <a name="ts_otp_helper" />O Decrypt9 ou o Hourglass9 não restaura / não encontra um backup da minha NAND
 
 1. Tenha a certeza que não tem uma pasta chamada "Decrypt9" **na raíz** do cartão SD
@@ -58,13 +74,17 @@ Copiou o ficheiro `arm9loaderhax.bin` errado para o seu cartão SD (só era supo
        + Região EUR: Apague `00000098`
        + Região JPN: Apague `00000082`
        + Região USA: Apague `0000008f`
-5. Tente [este](https://mega.nz/#!YxMiGDhB!VZLv2XPSqFFzEhf4kGMXAdQtSpIGvnp2vu2W1j4o7cc/) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDanVaR3FTUTFqNFU/view?usp=sharing))payload de teste.
+5. Se **NÃO** começou na Parte 1 com uma NAND 3.X ou 4.X, tenha a certeza que não tem um ficheiro `firmware.bin` na pasta  `/luma/`
+6. Se começou com a Parte 1 com uma NAND 3.X ou 4.X, tenha a certeza que copiou o ficheiro `firmware.bin` para a pasta  `/luma/`
+    + New 3DS: [`firmware.bin`](https://mega.nz/#!U91yCaoR!JU1lB8ZqlihyHXcUCwQs95X4-xIzCF8au3RVq8CbKQw) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDdm9wODhtUDRVMjg))
+    + Old 3DS: [`firmware.bin`](https://mega.nz/#!5hsSTK6Q!u3o0qQ8BTcnEXj11kHizg3yKXPxH-JXGNBlKi22YrO0) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDQU9DOXZFenRqaXc))
+7. Tente [este](https://mega.nz/#!YxMiGDhB!VZLv2XPSqFFzEhf4kGMXAdQtSpIGvnp2vu2W1j4o7cc/) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDanVaR3FTUTFqNFU/view?usp=sharing))payload de teste.
    1. Renomeie `/arm9loaderhax.bin`, se existir para outra coisa.
    2. Coloque o `arm9loaderhax.bin` do arquivo acima na raíz do cartão SD.
    3. Insira o cartão SD na 3DS e ligue-a.
    4. Pressione A. A sua 3DS deve desligar; Isto significa que o Arm9LoaderHax está a funcionar e outra coisa é que não está funcional; A sua consola **não** está bloqueada.
-6. Se fez um downgrade préviamente com um Gateway, leia [isto](https://github.com/AuroraWright/Luma3DS/wiki/FAQ-and-Troubleshooting#i-get-a-black-screen-on-boot-with-an-old-3ds-which-has-been-downgraded-from-the-gateway-menu-in-the-past)
-7. A sua 3DS pode estar brickada. Para suporte, peça ajuda no [#3dshacks no IRC Rizon](https://gate.omicron.pw/)
+8. Se fez um downgrade préviamente com um Gateway, leia [isto](https://github.com/AuroraWright/Luma3DS/wiki/FAQ-and-Troubleshooting#i-get-a-black-screen-on-boot-with-an-old-3ds-which-has-been-downgraded-from-the-gateway-menu-in-the-past)
+9. A sua 3DS pode estar brickada. Para suporte, peça ajuda no [#3dshacks no IRC Rizon](https://gate.omicron.pw/)
 
 ## <a name="ts_sys_blue" />Ecrã azul quando a 3DS liga (erro de bootrom)
 
