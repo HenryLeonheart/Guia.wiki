@@ -4,7 +4,7 @@ Esta é uma secção complementar do guia para mudar de região numa SysNAND com
 
 *Este processo vai desvincular o NNID do seu sistema, dado tornar-se incompatível com ele após a mudança de região. Os NNIDs estão selados numa região da consola que os criou e como tal, não pode ser transferida entre regiões sem ser usado um método [muito complexo e avançado](https://gist.githubusercontent.com/yifanlu/e80db121d38aceb8cca0e03cefd5853b/raw/3c4dd89869156ca0f945a2791e699acfdb32b510/gistfile1.txt).*
 
-ADepois deste processo, apenas as Old 3DS irão poder aceder à eShop depois de criar um NNID. As New 3DS com regiões modificadas não cosneguem aceder à eShop!
+Depois deste processo, apenas as Old 3DS irão poder aceder à eShop depois de criar um NNID. As New 3DS com regiões modificadas não cosneguem aceder à eShop!
 
 **Mudar de região é quase desnecessário dado que o Luma3DS agora permite instalações sem bloqueio regional e [emulação regional por título](https://github.com/AuroraWright/Luma3DS/wiki/Options-and-usage).**
 
