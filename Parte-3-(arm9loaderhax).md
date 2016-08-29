@@ -16,7 +16,7 @@ O ficheiro `arm9loaderhax.bin` é o que é executado pelo arm9loaderhax depois d
 
 Neste caso vai ser usado o Luma3DS da [AuroraWright](https://github.com/AuroraWright/) para abrir a SysNAND modificada diretamente, o que permite dar a volta à necessidade de utilizar uma RedNAND, simplificando o processo de usar uma 3DS hackeada e também poupando espaço no cartão SD.
 
-Once arm9loaderhax is installed and Luma3DS is setup with the correct options, we then restore our previous backup.
+Assim que o arm9loaderhax esteja instalado e o Luma3DS tenha as opções corretas, restauramos então o backup anterior.
 
 Durante este processo, também vão ser configurados alguns programas como:
 * **FBI** _(instala CIAs de jogos e aplicações)_
@@ -62,15 +62,15 @@ Durante este processo, também vão ser configurados alguns programas como:
 
 ##### Section II - Installing arm9loaderhax
 
-12. Reinsert your SD card into your 2.1.0 3DS
-14. Go to `http://dukesrg.github.io/2xrsa.html?arm11.bin` on your 3DS
-    + If you get an error, [follow this troubleshooting guide](Troubleshooting#ts_browser)
-    + If you get a glitched screen, [follow this troubleshooting guide](Troubleshooting#ts_safe_a9lh_screen)
-14. Press (Select) to Full Install
-15. The installer will now install arm9loaderhax on your device (this is very fast)
-18. For now, booting to a black screen or a message about `firmware.bin` is normal (Luma3DS cannot boot a 2.1.0 NAND), just continue with the instructions
-16. Shut down your console, hold the power button until it turns off if necessary
-18. Copy your console specific `OTP.bin` from the `/a9lh/` folder on your SD card to a safe location on your computer and back it up to multiple locations (such as online file storage), then reinsert your SD card your 2.1.0 3DS
+12. Reinsira o seu cartão SD na 3DS 2.1.0.
+13. Vá a `http://dukesrg.github.io/2xrsa.html?arm11.bin` na sua 3DS.
+    + Se encontrar um erro, [siga este guia de resolução de problemas](Troubleshooting#ts_browser)
+    + Se o ecrã parecer apresentar problemas, [siga este guia de resolução de problemas](Troubleshooting#ts_safe_a9lh_screen)
+14. Pressione (Select) para seguir a Instalação Completa
+15. O instalador irá agora colocar o arm9loaderhax no seu dispositivo (tal é bastante rápido)
+18. Por agora, encontrar um ecrã preto ou uma mensagem sobre `firmware.bin` no arranque é normal (o Luma3DS não consegue arrancar uma NAND 2.1.0), por isso continue com as instruções
+16. Desligue a sua consola, mantenha o botão power premido até se desligar se necessário
+18. Copie o ficheiro `OTP.bin` específico da sua consola da pasta `/a9lh/` no seu cartão SD para uma localização segura no seu computador e faça um backup do mesmo para várias localizações (como serviços de armazenamento online) e reinsira então o seu cartão SD na sua 3DS 2.1.0
 
 ##### Section III - Configuring Luma3DS
 
